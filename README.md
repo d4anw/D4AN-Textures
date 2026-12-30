@@ -1,6 +1,6 @@
-# D4AN Textures
+# D4anTextures
 
-Texture packs, custom skin looks and your own map colours for Stumble Cups on Windows.
+Skins, maps and menus in your own colours, for Stumble Cups on Windows.
 
 Download it at [d4antextures.site](https://d4antextures.site) or from [Releases](https://github.com/d4anw/D4AN-Textures/releases/latest).
 
